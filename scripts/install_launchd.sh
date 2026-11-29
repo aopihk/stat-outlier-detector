@@ -34,6 +34,11 @@ cat > "$PLIST" <<PLIST
   <key>Label</key><string>$LABEL</string>
   <key>ProgramArguments</key>
   <array>
+    <!-- Keep the Mac awake for the run: launchd starts missed jobs during a brief
+         background wake, and the Mac otherwise falls back asleep mid-request. -->
+    <string>/usr/bin/caffeinate</string>
+    <string>-i</string>
+    <string>-s</string>
     <string>$BIN</string>
     <string>run</string>
     <string>--wait-for-data</string>

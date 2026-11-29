@@ -51,9 +51,12 @@ scripts/install_launchd.sh 7 30     # daily at 07:30
 scripts/install_launchd.sh uninstall
 ```
 
-The job runs `nba-outliers run --wait-for-data`. If games are final but the stats feed
-hasn't caught up, it waits and retries (`[data]` in config). Output goes to `logs/`.
-launchd runs a missed job when the Mac wakes from sleep, but not if it was shut down.
+The job runs `nba-outliers run --wait-for-data` under `caffeinate -i -s`, which keeps the
+Mac awake until the run finishes (about 30 seconds) and then lets it sleep. If games are
+final but the stats feed hasn't caught up, it waits and retries (`[data]` in config).
+Output goes to `logs/`. launchd runs a missed job when the Mac wakes from sleep, but not if
+it was shut down. For an on-time start, schedule a wake just before it:
+`sudo pmset repeat wake MTWRFSU 07:59:00`.
 
 **Because this repo lives under `~/Documents`,** macOS privacy protection may block the
 background job from reading it. If `logs/launchd.err.log` shows `Operation not permitted`,
