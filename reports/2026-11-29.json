@@ -1,0 +1,183 @@
+{
+  "date": "2026-11-29",
+  "games": 10,
+  "quiet_night": false,
+  "n_over_threshold": 6,
+  "warnings": [],
+  "baseline": {
+    "method": "bayesian",
+    "seasons_back": 2,
+    "season_decay": [
+      1.0,
+      0.5,
+      0.25
+    ],
+    "recency_half_life_games": 15,
+    "normalization": "per_minute",
+    "minutes_basis": "expected",
+    "expected_minutes_window": 5,
+    "expected_minutes_recent_weight": 0.6,
+    "distribution": "count",
+    "thin_history_prior": "cohort",
+    "min_games_own": 8,
+    "exp_decay_half_life_games": 25,
+    "fixed_weights": [
+      0.6,
+      0.3,
+      0.1
+    ],
+    "fill_strength_minutes": 150,
+    "fill_strength_attempts": 60,
+    "minutes_tiers": [
+      15,
+      25,
+      32
+    ],
+    "dispersion_prior_games": 20,
+    "pct_concentration": 150,
+    "max_abs_z": 8.0,
+    "per_game_minutes_equiv": 30,
+    "prior_strength_minutes": {
+      "PTS": 400,
+      "REB": 300,
+      "AST": 300,
+      "OREB": 500,
+      "TOV": 500,
+      "STL": 800,
+      "BLK": 800,
+      "FG3M": 800
+    },
+    "prior_strength_attempts": {
+      "FG_PCT": 300,
+      "FG3_PCT": 250,
+      "FT_PCT": 150
+    },
+    "std_floor": {
+      "PTS": 4.0,
+      "REB": 2.5,
+      "AST": 2.0,
+      "OREB": 1.2,
+      "TOV": 1.2,
+      "STL": 1.0,
+      "BLK": 1.0,
+      "FG3M": 1.2
+    }
+  },
+  "items": [
+    {
+      "kind": "league",
+      "entity": "P:1641705",
+      "name": "Victor Wembanyama",
+      "team": "SAS",
+      "matchup": "SAS vs. BOS",
+      "stat": "MILESTONE:BLK",
+      "value": 7.0,
+      "expected": null,
+      "z": 3.4,
+      "reason": "7 BLK (top 0.037% of player games; averaging 3.7 this season)",
+      "line": "40 pts, 10 reb, 3 ast, 7 blk \u00b7 13-23 FG, 1-5 3PT \u00b7 31 min",
+      "tags": [],
+      "score": 3.06,
+      "context": [
+        "40 PTS (top 0.52% of player games)"
+      ],
+      "brief": "7 BLK (top 0.037% of player games)",
+      "rank": 1
+    },
+    {
+      "kind": "personal",
+      "entity": "P:203994",
+      "name": "Jusuf Nurki\u0107",
+      "team": "UTA",
+      "matchup": "UTA vs. PHX",
+      "stat": "AST",
+      "value": 13.0,
+      "expected": 3.0655939644446786,
+      "z": 3.052691162429919,
+      "reason": "13 AST vs 3.1 expected (a 1-in-880 game for this player; averaged 4.8 last season)",
+      "line": "10 pts, 13 reb, 13 ast \u00b7 4-9 FG, 2-4 3PT \u00b7 21 min",
+      "tags": [],
+      "score": 3.052691162429919,
+      "context": [],
+      "brief": "13 AST vs 3.1 expected (1-in-880)",
+      "rank": 2
+    },
+    {
+      "kind": "under",
+      "entity": "P:1629630",
+      "name": "Ja Morant",
+      "team": "POR",
+      "matchup": "POR vs. NOP",
+      "stat": "TOV",
+      "value": 9.0,
+      "expected": 2.5172334019750764,
+      "z": 3.0128185272369383,
+      "reason": "9 TOV vs 2.5 expected (a 1-in-770 game for this player; highest in 3 seasons, averaging 1.2 this season)",
+      "line": "24 pts, 3 reb, 10 ast \u00b7 9-17 FG, 2-6 3PT \u00b7 28 min",
+      "tags": [],
+      "score": 3.0128185272369383,
+      "context": [],
+      "brief": "9 TOV vs 2.5 expected (1-in-770)",
+      "rank": 3
+    },
+    {
+      "kind": "league",
+      "entity": "P:1642847",
+      "name": "Jeremiah Fears",
+      "team": "NOP",
+      "matchup": "NOP @ POR",
+      "stat": "LEAGUE:STL",
+      "value": 6.0,
+      "expected": null,
+      "z": 3.05741890808088,
+      "reason": "6 STL (top 0.11% of player games; season high, averaging 1.2 this season)",
+      "line": "11 pts, 2 reb, 5 ast, 6 stl \u00b7 3-14 FG, 1-5 3PT \u00b7 37 min",
+      "tags": [],
+      "score": 2.751677017272792,
+      "context": [],
+      "brief": "6 STL (top 0.11% of player games)",
+      "rank": 4
+    },
+    {
+      "kind": "under",
+      "entity": "P:1629631",
+      "name": "De'Andre Hunter",
+      "team": "SAC",
+      "matchup": "SAC vs. MIN",
+      "stat": "FG_PCT",
+      "value": 0.07142857142857142,
+      "expected": 0.4587814994665596,
+      "z": -2.7125476652465212,
+      "reason": "1-14 FG (7%) vs 46% expected (a 1-in-300 low for this player; 47% FG this season (84-178))",
+      "line": "4 pts, 3 reb, 1 ast \u00b7 1-14 FG, 0-3 3PT \u00b7 30 min",
+      "tags": [],
+      "score": 2.7125476652465212,
+      "context": [
+        "4 PTS vs 19 expected (1-in-110)"
+      ],
+      "brief": "1-14 FG (7%) vs 46% expected (1-in-300)",
+      "rank": 5
+    },
+    {
+      "kind": "league",
+      "entity": "P:1627734",
+      "name": "Domantas Sabonis",
+      "team": "SAC",
+      "matchup": "SAC vs. MIN",
+      "stat": "LEAGUE:REB",
+      "value": 19.0,
+      "expected": null,
+      "z": 2.892462712869618,
+      "reason": "19 REB (top 0.19% of player games; ties season high, averaging 13.3 this season)",
+      "line": "14 pts, 19 reb, 3 ast \u00b7 4-15 FG \u00b7 31 min",
+      "tags": [],
+      "score": 2.6032164415826564,
+      "context": [
+        "10 OREB vs 3.5 expected (1-in-120)",
+        "4-15 FG (27%) vs 57% expected (1-in-49)"
+      ],
+      "brief": "19 REB (top 0.19% of player games)",
+      "rank": 6
+    }
+  ]
+}
