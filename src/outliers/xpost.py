@@ -38,7 +38,9 @@ def x_length(text: str) -> int:
     return n
 
 
-def caption(report: dict, template: str) -> str:
+def caption(report: dict, template: str, quiet_template: str | None = None) -> str:
+    if report["quiet_night"] and quiet_template:
+        template = quiet_template
     d = date.fromisoformat(report["date"])
     items = report["items"]
     first = items[0]
@@ -193,7 +195,7 @@ def post_report(reports_dir: Path, d: date, xcfg: dict, *, dry_run: bool = False
 
     handle = xcfg.get("handle") or stored_handle(xcfg["keychain_service"])
     png = render_card(report, reports_dir / f"{d.isoformat()}.png", handle, xcfg["max_items_in_image"])
-    text = caption(report, xcfg["caption"])
+    text = caption(report, xcfg["caption"], xcfg.get("caption_quiet"))
     alt = alt_text(report) if xcfg["alt_text"] else ""
     if dry_run:
         print(f"--- caption ({x_length(text)}/{MAX_POST}) ---\n{text}\n--- alt text ({len(alt)}) ---\n{alt}\n"

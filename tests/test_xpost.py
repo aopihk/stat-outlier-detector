@@ -46,6 +46,8 @@ def test_caption_and_alt_fit(xcfg):
     assert "a 1-in-2,700 game" in caption(report(1), xcfg["caption"])
     assert "more" not in caption(report(1), xcfg["caption"])
     assert len(alt_text(report(10))) <= MAX_ALT
+    quiet = caption(report(3, quiet_night=True), xcfg["caption"], xcfg["caption_quiet"])
+    assert quiet.startswith("🏀 Quiet night") and "+2 more" in quiet and x_length(quiet) <= MAX_POST
 
 
 def test_x_length_counts_emoji_double():
@@ -56,7 +58,9 @@ def test_skip_reasons(tmp_path, xcfg):
     posted = tmp_path / "p.json"
     assert skip_reason(report(), xcfg, posted, False) is None
     assert "warnings" in skip_reason(report(warnings=["1 game missing"]), xcfg, posted, False)
-    assert skip_reason(report(quiet_night=True), xcfg, posted, False) == "quiet night"
+    assert skip_reason(report(quiet_night=True), xcfg, posted, False) is None
+    quiet_off = {**xcfg, "post_quiet_nights": False}
+    assert skip_reason(report(quiet_night=True), quiet_off, posted, False) == "quiet night"
     assert skip_reason(report(0), xcfg, posted, False) == "no items"
     posted.write_text("{}")
     assert "already posted" in skip_reason(report(), xcfg, posted, False)

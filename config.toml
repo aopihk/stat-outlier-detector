@@ -120,8 +120,9 @@ wait_for_data_attempts = 3
 [x]
 # Post each morning's report to X (caption + image card). Credentials: nba-outliers x-setup.
 enabled = false
-post_quiet_nights = false
+post_quiet_nights = true           # nothing cleared the bar: post the closest calls, flagged as quiet
 caption = "🏀 Biggest NBA outliers, {date}\n\n{top}\n\n{more}"
+caption_quiet = "🏀 Quiet night in the NBA, {date}: nothing cleared the bar. Closest call:\n\n{top}\n\n{more}"
 handle = ""                         # shown on the card; empty = the handle saved by x-setup
 alt_text = true
 max_items_in_image = 10

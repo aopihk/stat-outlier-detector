@@ -76,7 +76,7 @@ image card of the list, with the full list as alt text. Posting never fails the 
 ```
 
 Then set `[x] enabled = true` in `config.toml` and the daily job posts automatically. It
-skips quiet nights (`post_quiet_nights`), reports with warnings (games missing from the feed),
+posts quiet nights as "closest calls" (`post_quiet_nights`). It skips reports with warnings (games missing from the feed),
 nights older than last night, and nights already posted: each post is recorded in
 `reports/<date>.posted.json` (committed), and only `--repost` posts a night again.
 Credentials live only in the macOS Keychain, never in the repo.
