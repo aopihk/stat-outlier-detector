@@ -117,6 +117,16 @@ request_deadline_seconds = 90       # hard limit per request; a stalled call is 
 wait_for_data_minutes = 10          # if games are Final but stats are missing, wait and retry
 wait_for_data_attempts = 3
 
+[x]
+# Post each morning's report to X (caption + image card). Credentials: nba-outliers x-setup.
+enabled = false
+post_quiet_nights = false
+caption = "🏀 Biggest NBA outliers, {date}\n\n{top}\n\n{more}"
+handle = ""                         # shown on the card; empty = the handle saved by x-setup
+alt_text = true
+max_items_in_image = 10
+keychain_service = "nba-outliers-x"
+
 [git]
 commit = true
 push = true

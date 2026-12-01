@@ -64,6 +64,23 @@ either move the repo outside `~/Documents`, `~/Desktop` and `~/Downloads`, or gr
 Access to the Python binary in System Settings → Privacy & Security
 (run `readlink -f .venv/bin/python` to find it).
 
+## Posting to X
+
+After each morning's report, the run can post it to X as one post: a short caption plus an
+image card of the list, with the full list as alt text. Posting never fails the run.
+
+```sh
+.venv/bin/nba-outliers x-setup                  # once: store + verify credentials in Keychain
+.venv/bin/nba-outliers post --dry-run           # render reports/<date>.png, print caption + alt text
+.venv/bin/nba-outliers post 2026-11-30          # post one report by hand
+```
+
+Then set `[x] enabled = true` in `config.toml` and the daily job posts automatically. It
+skips quiet nights (`post_quiet_nights`), reports with warnings (games missing from the feed),
+nights older than last night, and nights already posted: each post is recorded in
+`reports/<date>.posted.json` (committed), and only `--repost` posts a night again.
+Credentials live only in the macOS Keychain, never in the repo.
+
 ## Tests
 
 ```sh

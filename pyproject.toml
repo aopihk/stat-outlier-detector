@@ -13,6 +13,9 @@ dependencies = [
     "numpy>=1.26",
     "scipy>=1.12",
     "rich>=13",
+    "Pillow>=10",
+    "keyring>=25",
+    "requests-oauthlib>=2",
 ]
 
 [project.optional-dependencies]
