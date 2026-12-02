@@ -70,7 +70,13 @@ def blend_rate(
             prior_rate, strength = s_prior / m_prior, min(k, m_prior)
         else:
             prior_rate, strength = 0.0, 0.0
+        # Recency shapes *which* current-season games count most, not how much evidence
+        # the season carries: rescale so the weights sum to the games played. Unscaled,
+        # the season would never weigh more than ~1.4 half-lives of games and the prior
+        # would never fade.
         wr = recency_weights(len(cur), b["recency_half_life_games"])
+        if len(wr):
+            wr = wr * len(wr) / wr.sum()
         m_cur = float((wr * cur[e]).sum())
         s_cur = float((wr * cur[x]).sum())
         if strength + m_cur <= 0:

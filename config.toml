@@ -56,15 +56,16 @@ per_game_minutes_equiv = 30
 
 # Prior strength "k": how many minutes of current-season play it takes to
 # weigh as much as the prior. Higher = trust history longer.
+# Tuned on a replay of 2025-26 (see PLAN.md 11): halving these predicted better, threes most.
 [baseline.prior_strength_minutes]
-PTS = 400
-REB = 300
-AST = 300
-OREB = 500
+PTS = 200
+REB = 150
+AST = 150
+OREB = 250
 TOV = 500
 STL = 800
-BLK = 800
-FG3M = 800
+BLK = 400
+FG3M = 250
 
 # Same idea for shooting percentages, in attempts.
 [baseline.prior_strength_attempts]

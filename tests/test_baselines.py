@@ -67,3 +67,19 @@ def test_recency_weights():
     w = recency_weights(3, 1)
     assert list(w) == [0.25, 0.5, 1.0]
     assert list(recency_weights(3, 0)) == [1, 1, 1]
+
+
+def test_current_season_weight_keeps_growing_with_recency_on(cfg):
+    """Recency weighting must not cap how much the current season counts."""
+    import pandas as pd
+
+    from outliers.baselines import blend_rate
+
+    def rate_after(n_cur):
+        prior = pd.DataFrame({"SEASON_IDX": [1] * 40, "MIN": [30.0] * 40, "PTS": [15.0] * 40})
+        cur = pd.DataFrame({"SEASON_IDX": [0] * n_cur, "MIN": [30.0] * n_cur, "PTS": [30.0] * n_cur})
+        return blend_rate(pd.concat([prior, cur]), "PTS", "MIN", 200, None, 0, cfg["baseline"]) * 30
+
+    early, mid, late = rate_after(5), rate_after(30), rate_after(80)
+    assert 15 < early < mid < late < 30
+    assert late > 28.5  # ~92% current season; the old capped weighting gave 26.5
