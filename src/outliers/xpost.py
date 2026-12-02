@@ -155,8 +155,13 @@ class XClient:
         self._request("POST", "/media/metadata",
                       json={"id": media_id, "metadata": {"alt_text": {"text": text}}})
 
-    def create_post(self, text: str, media_ids: list[str]) -> str:
-        return self._request("POST", "/tweets", json={"text": text, "media": {"media_ids": media_ids}})["data"]["id"]
+    def create_post(self, text: str, media_ids: list[str], reply_to: str | None = None) -> str:
+        body = {"text": text}
+        if media_ids:
+            body["media"] = {"media_ids": media_ids}
+        if reply_to:
+            body["reply"] = {"in_reply_to_tweet_id": reply_to}
+        return self._request("POST", "/tweets", json=body)["data"]["id"]
 
 
 # ---------- the posting step ----------
