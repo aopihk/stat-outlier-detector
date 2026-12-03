@@ -120,3 +120,13 @@ def test_milestone_merges_with_same_stat(cfg):
     top = select(cands[2:], cfg).items[0]
     assert top.reason == "23 REB (top 0.017% of player games)"
     assert top.context == ["20-20 game (22 PTS, 23 REB)"]
+
+
+def test_milestone_context_uses_explained_brief(cfg):
+    from outliers.detect import Candidate
+    def cand(stat, z, brief):
+        return Candidate("league", "P:1", "A", "T", "T vs U", stat, 45, None, z, brief, "")
+    top = select([cand("MILESTONE:TRIPLE_DOUBLE", 4.5, "40-point triple-double (45/12/11)"),
+                  cand("MILESTONE:PTS", 3.6, "45 PTS"),
+                  cand("LEAGUE:PTS", 3.0, "45 PTS (top 0.1% of player games)")], cfg).items[0]
+    assert top.context == ["45 PTS (top 0.1% of player games)"]

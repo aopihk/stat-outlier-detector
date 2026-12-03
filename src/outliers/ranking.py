@@ -40,9 +40,14 @@ def select(cands: list[Candidate], cfg: dict, top_n: int | None = None) -> Selec
                 top.value, top.expected, top.reason, top.brief = same.value, same.expected, same.reason, same.brief
         top.context = []
         for c in group[1:]:
-            if c.score >= g["context_score"] and _base_stat(c.stat) not in seen:
-                top.context.append(c.brief)
-                seen.add(_base_stat(c.stat))
+            base = _base_stat(c.stat)
+            if c.score >= g["context_score"] and base not in seen:
+                brief = c.brief
+                if c.stat.startswith("MILESTONE:"):  # "45 PTS" alone says nothing; use the stat's own entry
+                    brief = next((o.brief for o in group if _base_stat(o.stat) == base
+                                  and not o.stat.startswith("MILESTONE:")), brief)
+                top.context.append(brief)
+                seen.add(base)
         best.append(top)
     best.sort(key=lambda c: c.score, reverse=True)
 
