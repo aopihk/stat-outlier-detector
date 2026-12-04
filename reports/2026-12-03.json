@@ -1,0 +1,108 @@
+{
+  "date": "2026-12-03",
+  "games": 3,
+  "quiet_night": false,
+  "n_over_threshold": 2,
+  "warnings": [],
+  "baseline": {
+    "method": "bayesian",
+    "seasons_back": 2,
+    "season_decay": [
+      1.0,
+      0.5,
+      0.25
+    ],
+    "recency_half_life_games": 15,
+    "normalization": "per_minute",
+    "minutes_basis": "expected",
+    "expected_minutes_window": 5,
+    "expected_minutes_recent_weight": 0.6,
+    "distribution": "count",
+    "thin_history_prior": "cohort",
+    "min_games_own": 8,
+    "exp_decay_half_life_games": 25,
+    "fixed_weights": [
+      0.6,
+      0.3,
+      0.1
+    ],
+    "fill_strength_minutes": 150,
+    "fill_strength_attempts": 60,
+    "minutes_tiers": [
+      15,
+      25,
+      32
+    ],
+    "dispersion_prior_games": 20,
+    "pct_concentration": 150,
+    "max_abs_z": 8.0,
+    "per_game_minutes_equiv": 30,
+    "prior_strength_minutes": {
+      "PTS": 200,
+      "REB": 150,
+      "AST": 150,
+      "OREB": 250,
+      "TOV": 500,
+      "STL": 800,
+      "BLK": 400,
+      "FG3M": 250
+    },
+    "prior_strength_attempts": {
+      "FG_PCT": 300,
+      "FG3_PCT": 250,
+      "FT_PCT": 150
+    },
+    "std_floor": {
+      "PTS": 4.0,
+      "REB": 2.5,
+      "AST": 2.0,
+      "OREB": 1.2,
+      "TOV": 1.2,
+      "STL": 1.0,
+      "BLK": 1.0,
+      "FG3M": 1.2
+    }
+  },
+  "items": [
+    {
+      "kind": "personal",
+      "entity": "P:1643408",
+      "name": "Darryn Peterson",
+      "team": "UTA",
+      "matchup": "UTA @ POR",
+      "stat": "BLK",
+      "value": 6.0,
+      "expected": 0.5709865547353606,
+      "z": 3.5346517593107563,
+      "reason": "6 BLK vs 0.6 expected (a 1-in-4,900 game for this player; career high, averaging 0.7 this season)",
+      "line": "22 pts, 2 reb, 3 ast, 6 blk \u00b7 7-16 FG, 1-6 3PT \u00b7 37 min",
+      "tags": [
+        "Rookie"
+      ],
+      "score": 3.5346517593107563,
+      "context": [],
+      "brief": "6 BLK vs 0.6 expected (1-in-4,900)",
+      "rank": 1
+    },
+    {
+      "kind": "personal",
+      "entity": "P:1642848",
+      "name": "Tre Johnson",
+      "team": "WAS",
+      "matchup": "WAS @ MIA",
+      "stat": "FG3M",
+      "value": 6.0,
+      "expected": 0.9977495598902767,
+      "z": 2.894987083462911,
+      "reason": "6 3PM vs 1.0 expected (a 1-in-530 game for this player; season high, averaging 1.2 this season)",
+      "line": "22 pts, 1 reb, 1 ast \u00b7 8-16 FG, 6-13 3PT \u00b7 24 min",
+      "tags": [],
+      "score": 2.894987083462911,
+      "context": [
+        "22 PTS vs 6.4 expected (1-in-270)"
+      ],
+      "brief": "6 3PM vs 1.0 expected (1-in-530)",
+      "rank": 2
+    }
+  ]
+}
