@@ -1,0 +1,104 @@
+{
+  "date": "2026-12-04",
+  "games": 2,
+  "quiet_night": false,
+  "n_over_threshold": 2,
+  "warnings": [],
+  "baseline": {
+    "method": "bayesian",
+    "seasons_back": 2,
+    "season_decay": [
+      1.0,
+      0.5,
+      0.25
+    ],
+    "recency_half_life_games": 15,
+    "normalization": "per_minute",
+    "minutes_basis": "expected",
+    "expected_minutes_window": 5,
+    "expected_minutes_recent_weight": 0.6,
+    "distribution": "count",
+    "thin_history_prior": "cohort",
+    "min_games_own": 8,
+    "exp_decay_half_life_games": 25,
+    "fixed_weights": [
+      0.6,
+      0.3,
+      0.1
+    ],
+    "fill_strength_minutes": 150,
+    "fill_strength_attempts": 60,
+    "minutes_tiers": [
+      15,
+      25,
+      32
+    ],
+    "dispersion_prior_games": 20,
+    "pct_concentration": 150,
+    "max_abs_z": 8.0,
+    "per_game_minutes_equiv": 30,
+    "prior_strength_minutes": {
+      "PTS": 200,
+      "REB": 150,
+      "AST": 150,
+      "OREB": 250,
+      "TOV": 500,
+      "STL": 800,
+      "BLK": 400,
+      "FG3M": 250
+    },
+    "prior_strength_attempts": {
+      "FG_PCT": 300,
+      "FG3_PCT": 250,
+      "FT_PCT": 150
+    },
+    "std_floor": {
+      "PTS": 4.0,
+      "REB": 2.5,
+      "AST": 2.0,
+      "OREB": 1.2,
+      "TOV": 1.2,
+      "STL": 1.0,
+      "BLK": 1.0,
+      "FG3M": 1.2
+    }
+  },
+  "items": [
+    {
+      "kind": "personal",
+      "entity": "P:1629655",
+      "name": "Daniel Gafford",
+      "team": "DAL",
+      "matchup": "DAL vs. SAS",
+      "stat": "PTS",
+      "value": 32.0,
+      "expected": 9.490656402912576,
+      "z": 2.808734840799327,
+      "reason": "32 PTS vs 9.5 expected (a 1-in-400 game for this player; highest in 3 seasons, averaging 8.4 this season)",
+      "line": "32 pts, 11 reb, 5 ast, 3 stl \u00b7 12-17 FG, 3-3 3PT \u00b7 33 min",
+      "tags": [],
+      "score": 2.808734840799327,
+      "context": [],
+      "brief": "32 PTS vs 9.5 expected (1-in-400)",
+      "rank": 1
+    },
+    {
+      "kind": "personal",
+      "entity": "P:1628368",
+      "name": "De'Aaron Fox",
+      "team": "SAS",
+      "matchup": "SAS @ DAL",
+      "stat": "AST",
+      "value": 13.0,
+      "expected": 5.2661901440330015,
+      "z": 2.6187606497823994,
+      "reason": "13 AST vs 5.3 expected (a 1-in-230 game for this player; season high, averaging 5.3 this season)",
+      "line": "19 pts, 10 reb, 13 ast \u00b7 6-11 FG, 1-4 3PT \u00b7 34 min",
+      "tags": [],
+      "score": 2.6187606497823994,
+      "context": [],
+      "brief": "13 AST vs 5.3 expected (1-in-230)",
+      "rank": 2
+    }
+  ]
+}
