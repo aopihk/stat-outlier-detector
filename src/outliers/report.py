@@ -61,7 +61,7 @@ def to_markdown(d: date, sel: Selection, n_games: int, warnings: list[str], cfg:
     b = cfg["baseline"]
     lines += ["", f"<sub>Baseline: {b['method']}, {b['normalization']}, {b['minutes_basis']} minutes, "
               f"{b['distribution']} model, {b['seasons_back']} prior seasons. "
-              f"{sel.n_over_threshold} entries cleared the bar (about {odds(cfg['general']['min_score'])} or rarer).</sub>", ""]
+              f"{sel.n_over_threshold} {'entry' if sel.n_over_threshold == 1 else 'entries'} cleared the bar (about {odds(cfg['general']['min_score'])} or rarer).</sub>", ""]
     return "\n".join(lines)
 
 
