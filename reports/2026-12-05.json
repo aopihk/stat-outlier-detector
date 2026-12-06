@@ -1,0 +1,86 @@
+{
+  "date": "2026-12-05",
+  "games": 2,
+  "quiet_night": false,
+  "n_over_threshold": 1,
+  "warnings": [],
+  "baseline": {
+    "method": "bayesian",
+    "seasons_back": 2,
+    "season_decay": [
+      1.0,
+      0.5,
+      0.25
+    ],
+    "recency_half_life_games": 15,
+    "normalization": "per_minute",
+    "minutes_basis": "expected",
+    "expected_minutes_window": 5,
+    "expected_minutes_recent_weight": 0.6,
+    "distribution": "count",
+    "thin_history_prior": "cohort",
+    "min_games_own": 8,
+    "exp_decay_half_life_games": 25,
+    "fixed_weights": [
+      0.6,
+      0.3,
+      0.1
+    ],
+    "fill_strength_minutes": 150,
+    "fill_strength_attempts": 60,
+    "minutes_tiers": [
+      15,
+      25,
+      32
+    ],
+    "dispersion_prior_games": 20,
+    "pct_concentration": 150,
+    "max_abs_z": 8.0,
+    "per_game_minutes_equiv": 30,
+    "prior_strength_minutes": {
+      "PTS": 200,
+      "REB": 150,
+      "AST": 150,
+      "OREB": 250,
+      "TOV": 500,
+      "STL": 800,
+      "BLK": 400,
+      "FG3M": 250
+    },
+    "prior_strength_attempts": {
+      "FG_PCT": 300,
+      "FG3_PCT": 250,
+      "FT_PCT": 150
+    },
+    "std_floor": {
+      "PTS": 4.0,
+      "REB": 2.5,
+      "AST": 2.0,
+      "OREB": 1.2,
+      "TOV": 1.2,
+      "STL": 1.0,
+      "BLK": 1.0,
+      "FG3M": 1.2
+    }
+  },
+  "items": [
+    {
+      "kind": "team",
+      "entity": "T:1610612757",
+      "name": "POR",
+      "team": "POR",
+      "matchup": "POR vs. MEM",
+      "stat": "FT_PCT",
+      "value": 0.35714285714285715,
+      "expected": 0.7850130245278565,
+      "z": -3.263484104958213,
+      "reason": "5-14 FT (36%) (bottom 0.055% of team games since 2024-25)",
+      "line": "88-102 L \u00b7 34-94 FG, 15-47 3PT, 10 TOV, 44 REB",
+      "tags": [],
+      "score": 2.9371356944623916,
+      "context": [],
+      "brief": "5-14 FT (36%) (bottom 0.055% of team games since 2024-25)",
+      "rank": 1
+    }
+  ]
+}
