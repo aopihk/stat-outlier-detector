@@ -1,0 +1,122 @@
+{
+  "date": "2026-12-06",
+  "games": 7,
+  "quiet_night": false,
+  "n_over_threshold": 3,
+  "warnings": [],
+  "baseline": {
+    "method": "bayesian",
+    "seasons_back": 2,
+    "season_decay": [
+      1.0,
+      0.5,
+      0.25
+    ],
+    "recency_half_life_games": 15,
+    "normalization": "per_minute",
+    "minutes_basis": "expected",
+    "expected_minutes_window": 5,
+    "expected_minutes_recent_weight": 0.6,
+    "distribution": "count",
+    "thin_history_prior": "cohort",
+    "min_games_own": 8,
+    "exp_decay_half_life_games": 25,
+    "fixed_weights": [
+      0.6,
+      0.3,
+      0.1
+    ],
+    "fill_strength_minutes": 150,
+    "fill_strength_attempts": 60,
+    "minutes_tiers": [
+      15,
+      25,
+      32
+    ],
+    "dispersion_prior_games": 20,
+    "pct_concentration": 150,
+    "max_abs_z": 8.0,
+    "per_game_minutes_equiv": 30,
+    "prior_strength_minutes": {
+      "PTS": 200,
+      "REB": 150,
+      "AST": 150,
+      "OREB": 250,
+      "TOV": 500,
+      "STL": 800,
+      "BLK": 400,
+      "FG3M": 250
+    },
+    "prior_strength_attempts": {
+      "FG_PCT": 300,
+      "FG3_PCT": 250,
+      "FT_PCT": 150
+    },
+    "std_floor": {
+      "PTS": 4.0,
+      "REB": 2.5,
+      "AST": 2.0,
+      "OREB": 1.2,
+      "TOV": 1.2,
+      "STL": 1.0,
+      "BLK": 1.0,
+      "FG3M": 1.2
+    }
+  },
+  "items": [
+    {
+      "kind": "league",
+      "entity": "P:203999",
+      "name": "Nikola Joki\u0107",
+      "team": "DEN",
+      "matchup": "DEN vs. SAC",
+      "stat": "MILESTONE:TRIPLE_DOUBLE",
+      "value": 0.0,
+      "expected": null,
+      "z": 3.3,
+      "reason": "30-point triple-double (30/13/10)",
+      "line": "30 pts, 13 reb, 10 ast \u00b7 12-23 FG, 2-7 3PT \u00b7 35 min",
+      "tags": [],
+      "score": 2.9699999999999998,
+      "context": [],
+      "brief": "30-point triple-double (30/13/10)",
+      "rank": 1
+    },
+    {
+      "kind": "personal",
+      "entity": "P:1631170",
+      "name": "Jaime Jaquez Jr.",
+      "team": "MIL",
+      "matchup": "MIL @ UTA",
+      "stat": "OREB",
+      "value": 6.0,
+      "expected": 1.2450092347545965,
+      "z": 2.864383632671553,
+      "reason": "6 OREB vs 1.2 expected (a 1-in-480 game for this player; highest in 3 seasons, averaging 1.3 this season)",
+      "line": "19 pts, 8 reb, 3 ast \u00b7 6-11 FG, 1-3 3PT \u00b7 25 min",
+      "tags": [],
+      "score": 2.864383632671553,
+      "context": [],
+      "brief": "6 OREB vs 1.2 expected (1-in-480)",
+      "rank": 2
+    },
+    {
+      "kind": "personal",
+      "entity": "P:1628983",
+      "name": "Shai Gilgeous-Alexander",
+      "team": "OKC",
+      "matchup": "OKC vs. LAL",
+      "stat": "AST",
+      "value": 13.0,
+      "expected": 5.7028168170803575,
+      "z": 2.506676481947403,
+      "reason": "13 AST vs 5.7 expected (a 1-in-160 game for this player; season high, averaging 5.0 this season)",
+      "line": "23 pts, 5 reb, 13 ast \u00b7 9-21 FG, 1-4 3PT \u00b7 38 min",
+      "tags": [],
+      "score": 2.506676481947403,
+      "context": [],
+      "brief": "13 AST vs 5.7 expected (1-in-160)",
+      "rank": 3
+    }
+  ]
+}
