@@ -1,0 +1,181 @@
+{
+  "date": "2026-12-07",
+  "games": 4,
+  "quiet_night": false,
+  "n_over_threshold": 6,
+  "warnings": [],
+  "baseline": {
+    "method": "bayesian",
+    "seasons_back": 2,
+    "season_decay": [
+      1.0,
+      0.5,
+      0.25
+    ],
+    "recency_half_life_games": 15,
+    "normalization": "per_minute",
+    "minutes_basis": "expected",
+    "expected_minutes_window": 5,
+    "expected_minutes_recent_weight": 0.6,
+    "distribution": "count",
+    "thin_history_prior": "cohort",
+    "min_games_own": 8,
+    "exp_decay_half_life_games": 25,
+    "fixed_weights": [
+      0.6,
+      0.3,
+      0.1
+    ],
+    "fill_strength_minutes": 150,
+    "fill_strength_attempts": 60,
+    "minutes_tiers": [
+      15,
+      25,
+      32
+    ],
+    "dispersion_prior_games": 20,
+    "pct_concentration": 150,
+    "max_abs_z": 8.0,
+    "per_game_minutes_equiv": 30,
+    "prior_strength_minutes": {
+      "PTS": 200,
+      "REB": 150,
+      "AST": 150,
+      "OREB": 250,
+      "TOV": 500,
+      "STL": 800,
+      "BLK": 400,
+      "FG3M": 250
+    },
+    "prior_strength_attempts": {
+      "FG_PCT": 300,
+      "FG3_PCT": 250,
+      "FT_PCT": 150
+    },
+    "std_floor": {
+      "PTS": 4.0,
+      "REB": 2.5,
+      "AST": 2.0,
+      "OREB": 1.2,
+      "TOV": 1.2,
+      "STL": 1.0,
+      "BLK": 1.0,
+      "FG3M": 1.2
+    }
+  },
+  "items": [
+    {
+      "kind": "league",
+      "entity": "P:1630567",
+      "name": "Scottie Barnes",
+      "team": "TOR",
+      "matchup": "TOR vs. CHA",
+      "stat": "MILESTONE:PTS",
+      "value": 54.0,
+      "expected": null,
+      "z": 5.0,
+      "reason": "54 PTS (top 0.03% of player games; highest in 3 seasons, averaging 27.5 this season)",
+      "line": "54 pts, 7 reb, 7 ast \u00b7 23-38 FG, 1-3 3PT \u00b7 39 min",
+      "tags": [],
+      "score": 4.5,
+      "context": [],
+      "brief": "54 PTS (top 0.03% of player games)",
+      "rank": 1
+    },
+    {
+      "kind": "league",
+      "entity": "P:201939",
+      "name": "Stephen Curry",
+      "team": "GSW",
+      "matchup": "GSW @ NOP",
+      "stat": "MILESTONE:PTS",
+      "value": 47.0,
+      "expected": null,
+      "z": 3.6,
+      "reason": "47 PTS (top 0.098% of player games; season high, averaging 27.8 this season)",
+      "line": "47 pts, 2 reb, 3 ast \u00b7 14-21 FG, 9-12 3PT \u00b7 31 min",
+      "tags": [],
+      "score": 3.24,
+      "context": [
+        "9 3PM (top 0.1% of player games)",
+        "9-12 3PT (75%) vs 41% expected (1-in-46)"
+      ],
+      "brief": "47 PTS (top 0.098% of player games)",
+      "rank": 2
+    },
+    {
+      "kind": "under",
+      "entity": "P:1628389",
+      "name": "Bam Adebayo",
+      "team": "MIA",
+      "matchup": "MIA @ IND",
+      "stat": "REB",
+      "value": 1.0,
+      "expected": 9.397207484860791,
+      "z": -3.0205556807946685,
+      "reason": "1 REB vs 9.4 expected (a 1-in-790 low for this player; ties season low, averaging 8.6 this season)",
+      "line": "20 pts, 1 reb, 1 ast \u00b7 7-14 FG, 1-1 3PT \u00b7 34 min",
+      "tags": [],
+      "score": 3.0205556807946685,
+      "context": [],
+      "brief": "1 REB vs 9.4 expected (1-in-790)",
+      "rank": 3
+    },
+    {
+      "kind": "personal",
+      "entity": "P:1631107",
+      "name": "Nikola Jovi\u0107",
+      "team": "MIA",
+      "matchup": "MIA @ IND",
+      "stat": "AST",
+      "value": 9.0,
+      "expected": 1.5556771362061548,
+      "z": 2.9655611378037756,
+      "reason": "9 AST vs 1.6 expected (a 1-in-660 game for this player; highest in 3 seasons, averaging 1.6 this season)",
+      "line": "12 pts, 5 reb, 9 ast \u00b7 5-10 FG, 2-6 3PT \u00b7 27 min",
+      "tags": [],
+      "score": 2.9655611378037756,
+      "context": [],
+      "brief": "9 AST vs 1.6 expected (1-in-660)",
+      "rank": 4
+    },
+    {
+      "kind": "under",
+      "entity": "P:1630188",
+      "name": "Jalen Smith",
+      "team": "CHI",
+      "matchup": "CHI vs. BKN",
+      "stat": "PTS",
+      "value": 2.0,
+      "expected": 15.184278978426411,
+      "z": -2.691618280764392,
+      "reason": "2 PTS vs 15 expected (a 1-in-280 low for this player; season low, averaging 14.4 this season)",
+      "line": "2 pts, 5 reb, 1 ast \u00b7 1-8 FG, 0-5 3PT \u00b7 18 min",
+      "tags": [],
+      "score": 2.691618280764392,
+      "context": [],
+      "brief": "2 PTS vs 15 expected (1-in-280)",
+      "rank": 5
+    },
+    {
+      "kind": "team",
+      "entity": "T:1610612766",
+      "name": "CHA",
+      "team": "CHA",
+      "matchup": "CHA @ TOR",
+      "stat": "OREB",
+      "value": 24.0,
+      "expected": 14.124232465392367,
+      "z": 2.855931417669825,
+      "reason": "24 OREB (top 0.21% of team games since 2024-25)",
+      "line": "111-117 L \u00b7 34-88 FG, 13-32 3PT, 18 TOV, 47 REB",
+      "tags": [],
+      "score": 2.5703382759028424,
+      "context": [
+        "15 AST (bottom 0.97% of team games since 2024-25)"
+      ],
+      "brief": "24 OREB (top 0.21% of team games since 2024-25)",
+      "rank": 6
+    }
+  ]
+}
