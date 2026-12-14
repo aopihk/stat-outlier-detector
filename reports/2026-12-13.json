@@ -1,0 +1,110 @@
+{
+  "date": "2026-12-13",
+  "games": 6,
+  "quiet_night": false,
+  "n_over_threshold": 2,
+  "warnings": [],
+  "baseline": {
+    "method": "bayesian",
+    "seasons_back": 2,
+    "season_decay": [
+      1.0,
+      0.5,
+      0.25
+    ],
+    "recency_half_life_games": 15,
+    "normalization": "per_minute",
+    "minutes_basis": "expected",
+    "expected_minutes_window": 5,
+    "expected_minutes_recent_weight": 0.6,
+    "distribution": "count",
+    "thin_history_prior": "cohort",
+    "min_games_own": 8,
+    "exp_decay_half_life_games": 25,
+    "fixed_weights": [
+      0.6,
+      0.3,
+      0.1
+    ],
+    "fill_strength_minutes": 150,
+    "fill_strength_attempts": 60,
+    "minutes_tiers": [
+      15,
+      25,
+      32
+    ],
+    "dispersion_prior_games": 20,
+    "pct_concentration": 150,
+    "max_abs_z": 8.0,
+    "per_game_minutes_equiv": 30,
+    "prior_strength_minutes": {
+      "PTS": 200,
+      "REB": 150,
+      "AST": 150,
+      "OREB": 250,
+      "TOV": 500,
+      "STL": 800,
+      "BLK": 400,
+      "FG3M": 250
+    },
+    "prior_strength_attempts": {
+      "FG_PCT": 300,
+      "FG3_PCT": 250,
+      "FT_PCT": 150
+    },
+    "std_floor": {
+      "PTS": 4.0,
+      "REB": 2.5,
+      "AST": 2.0,
+      "OREB": 1.2,
+      "TOV": 1.2,
+      "STL": 1.0,
+      "BLK": 1.0,
+      "FG3M": 1.2
+    }
+  },
+  "items": [
+    {
+      "kind": "personal",
+      "entity": "P:1643551",
+      "name": "Ja'Kobi Gillespie",
+      "team": "SAS",
+      "matchup": "SAS vs. LAC",
+      "stat": "STL",
+      "value": 5.0,
+      "expected": 0.23365631804482362,
+      "z": 4.229453952262208,
+      "reason": "5 STL vs 0.2 expected (a 1-in-85,000 game for this player; season high, averaging 0.2 this season)",
+      "line": "17 pts, 1 reb, 2 ast, 5 stl \u00b7 6-8 FG, 5-7 3PT \u00b7 24 min",
+      "tags": [
+        "Rookie"
+      ],
+      "score": 4.229453952262208,
+      "context": [
+        "5 3PM vs 0.3 expected (1-in-16,000)"
+      ],
+      "brief": "5 STL vs 0.2 expected (1-in-85,000)",
+      "rank": 1
+    },
+    {
+      "kind": "league",
+      "entity": "P:1641705",
+      "name": "Victor Wembanyama",
+      "team": "SAS",
+      "matchup": "SAS vs. LAC",
+      "stat": "MILESTONE:PTS",
+      "value": 46.0,
+      "expected": null,
+      "z": 3.6,
+      "reason": "46 PTS (top 0.12% of player games; averaging 31.6 this season)",
+      "line": "46 pts, 15 reb, 8 ast, 3 stl, 3 blk \u00b7 18-35 FG, 2-6 3PT \u00b7 39 min",
+      "tags": [],
+      "score": 3.24,
+      "context": [
+        "15 REB (top 1% of player games)"
+      ],
+      "brief": "46 PTS (top 0.12% of player games)",
+      "rank": 2
+    }
+  ]
+}
