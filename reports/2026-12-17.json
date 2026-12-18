@@ -1,0 +1,124 @@
+{
+  "date": "2026-12-17",
+  "games": 3,
+  "quiet_night": false,
+  "n_over_threshold": 3,
+  "warnings": [],
+  "baseline": {
+    "method": "bayesian",
+    "seasons_back": 2,
+    "season_decay": [
+      1.0,
+      0.5,
+      0.25
+    ],
+    "recency_half_life_games": 15,
+    "normalization": "per_minute",
+    "minutes_basis": "expected",
+    "expected_minutes_window": 5,
+    "expected_minutes_recent_weight": 0.6,
+    "distribution": "count",
+    "thin_history_prior": "cohort",
+    "min_games_own": 8,
+    "exp_decay_half_life_games": 25,
+    "fixed_weights": [
+      0.6,
+      0.3,
+      0.1
+    ],
+    "fill_strength_minutes": 150,
+    "fill_strength_attempts": 60,
+    "minutes_tiers": [
+      15,
+      25,
+      32
+    ],
+    "dispersion_prior_games": 20,
+    "pct_concentration": 150,
+    "max_abs_z": 8.0,
+    "per_game_minutes_equiv": 30,
+    "prior_strength_minutes": {
+      "PTS": 200,
+      "REB": 150,
+      "AST": 150,
+      "OREB": 250,
+      "TOV": 500,
+      "STL": 800,
+      "BLK": 400,
+      "FG3M": 250
+    },
+    "prior_strength_attempts": {
+      "FG_PCT": 300,
+      "FG3_PCT": 250,
+      "FT_PCT": 150
+    },
+    "std_floor": {
+      "PTS": 4.0,
+      "REB": 2.5,
+      "AST": 2.0,
+      "OREB": 1.2,
+      "TOV": 1.2,
+      "STL": 1.0,
+      "BLK": 1.0,
+      "FG3M": 1.2
+    }
+  },
+  "items": [
+    {
+      "kind": "under",
+      "entity": "P:1642843",
+      "name": "Cooper Flagg",
+      "team": "DAL",
+      "matchup": "DAL @ PHI",
+      "stat": "TOV",
+      "value": 10.0,
+      "expected": 3.142636293099295,
+      "z": 2.9514577134444844,
+      "reason": "10 TOV vs 3.1 expected (a 1-in-630 game for this player; career high, averaging 3.2 this season)",
+      "line": "19 pts, 13 reb, 13 ast \u00b7 7-20 FG, 1-4 3PT \u00b7 39 min",
+      "tags": [],
+      "score": 2.9514577134444844,
+      "context": [
+        "13 AST (top 0.5% of player games)"
+      ],
+      "brief": "10 TOV vs 3.1 expected (1-in-630)",
+      "rank": 1
+    },
+    {
+      "kind": "under",
+      "entity": "P:1627759",
+      "name": "Jaylen Brown",
+      "team": "PHI",
+      "matchup": "PHI vs. DAL",
+      "stat": "PTS",
+      "value": 6.0,
+      "expected": 21.175616362202497,
+      "z": -2.6794665048032704,
+      "reason": "6 PTS vs 21 expected (a 1-in-270 low for this player; ties season low, averaging 21.4 this season)",
+      "line": "6 pts, 3 reb, 2 ast \u00b7 3-11 FG, 0-4 3PT \u00b7 25 min",
+      "tags": [],
+      "score": 2.6794665048032704,
+      "context": [],
+      "brief": "6 PTS vs 21 expected (1-in-270)",
+      "rank": 2
+    },
+    {
+      "kind": "personal",
+      "entity": "P:1630583",
+      "name": "Santi Aldama",
+      "team": "DAL",
+      "matchup": "DAL @ PHI",
+      "stat": "PTS",
+      "value": 23.0,
+      "expected": 7.329330625537467,
+      "z": 2.608698753197126,
+      "reason": "23 PTS vs 7.3 expected (a 1-in-220 game for this player; season high, averaging 6.4 this season)",
+      "line": "23 pts, 9 reb, 5 ast \u00b7 10-15 FG, 3-6 3PT \u00b7 39 min",
+      "tags": [],
+      "score": 2.608698753197126,
+      "context": [],
+      "brief": "23 PTS vs 7.3 expected (1-in-220)",
+      "rank": 3
+    }
+  ]
+}
