@@ -1,6 +1,6 @@
 #!/bin/zsh
 # Install (or remove) the daily launchd job.
-#   scripts/install_launchd.sh            install, runs daily at 06:00 local time
+#   scripts/install_launchd.sh            install, runs daily at 08:30 local time
 #   scripts/install_launchd.sh 7 30       install, runs daily at 07:30
 #   scripts/install_launchd.sh uninstall  remove
 set -euo pipefail
@@ -17,8 +17,8 @@ if [[ "${1:-}" == "uninstall" ]]; then
   exit 0
 fi
 
-HOUR="${1:-6}"
-MINUTE="${2:-0}"
+HOUR="${1:-8}"
+MINUTE="${2:-30}"
 
 if [[ ! -x "$BIN" ]]; then
   echo "Missing $BIN. Run: python3 -m venv .venv && .venv/bin/pip install -e ." >&2
