@@ -1,0 +1,127 @@
+{
+  "date": "2026-12-26",
+  "games": 8,
+  "quiet_night": false,
+  "n_over_threshold": 3,
+  "warnings": [],
+  "baseline": {
+    "method": "bayesian",
+    "seasons_back": 2,
+    "season_decay": [
+      1.0,
+      0.5,
+      0.25
+    ],
+    "recency_half_life_games": 15,
+    "normalization": "per_minute",
+    "minutes_basis": "expected",
+    "expected_minutes_window": 5,
+    "expected_minutes_recent_weight": 0.6,
+    "distribution": "count",
+    "thin_history_prior": "cohort",
+    "min_games_own": 8,
+    "exp_decay_half_life_games": 25,
+    "fixed_weights": [
+      0.6,
+      0.3,
+      0.1
+    ],
+    "fill_strength_minutes": 150,
+    "fill_strength_attempts": 60,
+    "minutes_tiers": [
+      15,
+      25,
+      32
+    ],
+    "dispersion_prior_games": 20,
+    "pct_concentration": 150,
+    "max_abs_z": 8.0,
+    "per_game_minutes_equiv": 30,
+    "prior_strength_minutes": {
+      "PTS": 200,
+      "REB": 150,
+      "AST": 150,
+      "OREB": 250,
+      "TOV": 500,
+      "STL": 800,
+      "BLK": 400,
+      "FG3M": 250
+    },
+    "prior_strength_attempts": {
+      "FG_PCT": 300,
+      "FG3_PCT": 250,
+      "FT_PCT": 150
+    },
+    "std_floor": {
+      "PTS": 4.0,
+      "REB": 2.5,
+      "AST": 2.0,
+      "OREB": 1.2,
+      "TOV": 1.2,
+      "STL": 1.0,
+      "BLK": 1.0,
+      "FG3M": 1.2
+    }
+  },
+  "items": [
+    {
+      "kind": "personal",
+      "entity": "P:1629651",
+      "name": "Nic Claxton",
+      "team": "CHI",
+      "matchup": "CHI vs. DET",
+      "stat": "REB",
+      "value": 15.0,
+      "expected": 5.31169910049302,
+      "z": 3.1398115164112834,
+      "reason": "15 REB vs 5.3 expected (a 1-in-1,200 game for this player; highest in 3 seasons, averaging 4.9 this season)",
+      "line": "18 pts, 15 reb, 1 ast \u00b7 7-7 FG \u00b7 35 min",
+      "tags": [],
+      "score": 3.1398115164112834,
+      "context": [],
+      "brief": "15 REB vs 5.3 expected (1-in-1,200)",
+      "rank": 1
+    },
+    {
+      "kind": "league",
+      "entity": "P:1642843",
+      "name": "Cooper Flagg",
+      "team": "DAL",
+      "matchup": "DAL vs. PHX",
+      "stat": "MILESTONE:AST",
+      "value": 15.0,
+      "expected": null,
+      "z": 3.0,
+      "reason": "15 AST (top 0.17% of player games; ties season high, averaging 7.9 this season)",
+      "line": "41 pts, 7 reb, 15 ast \u00b7 13-23 FG, 0-4 3PT \u00b7 40 min",
+      "tags": [],
+      "score": 2.7,
+      "context": [
+        "41 PTS (top 0.41% of player games)"
+      ],
+      "brief": "15 AST (top 0.17% of player games)",
+      "rank": 2
+    },
+    {
+      "kind": "team",
+      "entity": "T:1610612761",
+      "name": "TOR",
+      "team": "TOR",
+      "matchup": "TOR @ ORL",
+      "stat": "FG3_PCT",
+      "value": 0.12903225806451613,
+      "expected": 0.3424306531251465,
+      "z": -2.869245669262878,
+      "reason": "4-31 3PT (13%) (bottom 0.21% of team games since 2024-25)",
+      "line": "84-94 L \u00b7 35-90 FG, 4-31 3PT, 17 TOV, 45 REB",
+      "tags": [],
+      "score": 2.58232110233659,
+      "context": [
+        "4 3PM (bottom 0.48% of team games since 2024-25)",
+        "84 PTS (vs 111 usual, 1-in-160)"
+      ],
+      "brief": "4-31 3PT (13%) (bottom 0.21% of team games since 2024-25)",
+      "rank": 3
+    }
+  ]
+}
