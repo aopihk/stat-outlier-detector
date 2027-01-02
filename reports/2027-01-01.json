@@ -1,0 +1,144 @@
+{
+  "date": "2027-01-01",
+  "games": 6,
+  "quiet_night": false,
+  "n_over_threshold": 4,
+  "warnings": [],
+  "baseline": {
+    "method": "bayesian",
+    "seasons_back": 2,
+    "season_decay": [
+      1.0,
+      0.5,
+      0.25
+    ],
+    "recency_half_life_games": 15,
+    "normalization": "per_minute",
+    "minutes_basis": "expected",
+    "expected_minutes_window": 5,
+    "expected_minutes_recent_weight": 0.6,
+    "distribution": "count",
+    "thin_history_prior": "cohort",
+    "min_games_own": 8,
+    "exp_decay_half_life_games": 25,
+    "fixed_weights": [
+      0.6,
+      0.3,
+      0.1
+    ],
+    "fill_strength_minutes": 150,
+    "fill_strength_attempts": 60,
+    "minutes_tiers": [
+      15,
+      25,
+      32
+    ],
+    "dispersion_prior_games": 20,
+    "pct_concentration": 150,
+    "max_abs_z": 8.0,
+    "per_game_minutes_equiv": 30,
+    "prior_strength_minutes": {
+      "PTS": 200,
+      "REB": 150,
+      "AST": 150,
+      "OREB": 250,
+      "TOV": 500,
+      "STL": 800,
+      "BLK": 400,
+      "FG3M": 250
+    },
+    "prior_strength_attempts": {
+      "FG_PCT": 300,
+      "FG3_PCT": 250,
+      "FT_PCT": 150
+    },
+    "std_floor": {
+      "PTS": 4.0,
+      "REB": 2.5,
+      "AST": 2.0,
+      "OREB": 1.2,
+      "TOV": 1.2,
+      "STL": 1.0,
+      "BLK": 1.0,
+      "FG3M": 1.2
+    }
+  },
+  "items": [
+    {
+      "kind": "league",
+      "entity": "P:1642867",
+      "name": "Collin Murray-Boyles",
+      "team": "TOR",
+      "matchup": "TOR vs. LAC",
+      "stat": "LEAGUE:STL",
+      "value": 9.0,
+      "expected": null,
+      "z": 4.163693097466522,
+      "reason": "9 STL (top 0.0016% of player games; career high, averaging 1.8 this season)",
+      "line": "28 pts, 5 reb, 2 ast, 9 stl \u00b7 11-15 FG, 2-2 3PT \u00b7 28 min",
+      "tags": [],
+      "score": 3.74732378771987,
+      "context": [],
+      "brief": "9 STL (top 0.0016% of player games)",
+      "rank": 1
+    },
+    {
+      "kind": "personal",
+      "entity": "P:1631204",
+      "name": "Marcus Sasser",
+      "team": "DAL",
+      "matchup": "DAL @ HOU",
+      "stat": "STL",
+      "value": 5.0,
+      "expected": 0.23688855956248328,
+      "z": 3.588721761213115,
+      "reason": "5 STL vs 0.2 expected (a 1-in-6,000 game for this player; season high, averaging 0.1 this season)",
+      "line": "20 pts, 1 reb, 0 ast, 5 stl \u00b7 7-13 FG, 1-5 3PT \u00b7 28 min",
+      "tags": [],
+      "score": 3.588721761213115,
+      "context": [
+        "20 PTS vs 2.3 expected (1-in-2,900)"
+      ],
+      "brief": "5 STL vs 0.2 expected (1-in-6,000)",
+      "rank": 2
+    },
+    {
+      "kind": "personal",
+      "entity": "P:1642927",
+      "name": "Nate Bittle",
+      "team": "TOR",
+      "matchup": "TOR vs. LAC",
+      "stat": "BLK",
+      "value": 5.0,
+      "expected": 0.506138018517142,
+      "z": 3.2804899522231725,
+      "reason": "5 BLK vs 0.5 expected (a 1-in-1,900 game for this player; career high, averaging 0.8 this season)",
+      "line": "5 pts, 5 reb, 4 ast, 5 blk \u00b7 1-5 FG, 1-4 3PT \u00b7 19 min",
+      "tags": [
+        "Rookie"
+      ],
+      "score": 3.2804899522231725,
+      "context": [],
+      "brief": "5 BLK vs 0.5 expected (1-in-1,900)",
+      "rank": 3
+    },
+    {
+      "kind": "personal",
+      "entity": "P:1630619",
+      "name": "Moussa Ciss\u00e9",
+      "team": "DAL",
+      "matchup": "DAL @ HOU",
+      "stat": "REB",
+      "value": 12.0,
+      "expected": 2.4704440721414445,
+      "z": 2.6333910921611476,
+      "reason": "12 REB vs 2.5 expected (a 1-in-240 game for this player; season high, averaging 1.5 this season)",
+      "line": "8 pts, 12 reb, 1 ast, 3 stl \u00b7 3-6 FG \u00b7 27 min",
+      "tags": [],
+      "score": 2.6333910921611476,
+      "context": [],
+      "brief": "12 REB vs 2.5 expected (1-in-240)",
+      "rank": 4
+    }
+  ]
+}
